@@ -54,14 +54,8 @@ escape_latex_text <- function(x) {
 }
 ```
 
-\par\centering{\LARGE{Michael F. McCoy III}}
-\par\centering{PhD Student in Translational Biomedical Sciences (Neuroscience)}
-\vspace{-5pt}
-\par\centering{Rowan University}
-\vspace{-5pt}
-\par\centering{Virtua Health College of Medicine \& Life Sciences}
-\vspace{-5pt}
-\par\centering{Stratford, NJ}
+\par\centering{\cvheadingfont\LARGE Michael F. McCoy III}
+\par\centering{Neuroscientist}
 \vspace{-5pt}
 \par\centering{{\large\Letter} mccoym43@rowan.edu}
 \vspace{-5pt}
@@ -103,29 +97,48 @@ escape_latex_text <- function(x) {
 2026--Present &
 \textbf{PhD Student}, Kumari Lab, Rowan-Virtua School of Osteopathic Medicine \\
 & PI: Archana Kumari \\
-& Studying Gas1-dependent Hedgehog signaling during postnatal taste organ development, epithelial homeostasis, and sensory renewal using transgenic mouse models, histology, and immunofluorescence. Characterize region-specific effects on fungiform and circumvallate papillae through analyses of tissue morphology, epithelial proliferation, progenitor cell maintenance, and differentiated taste cell populations. \\[8pt]
+& \begin{itemize}\setlength{\itemsep}{0pt}
+  \item Use \textbf{transgenic mouse models, histology, and immunofluorescence} to study Gas1-dependent Hedgehog signaling in postnatal taste organ development, epithelial homeostasis, and sensory renewal.
+  \item Compare \textbf{fungiform and circumvallate papillae} by assessing tissue morphology, epithelial proliferation, progenitor cell maintenance, and differentiated taste cell populations.
+  \end{itemize} \\[8pt]
 
 2023--2025 &
 \textbf{Research Technician III}, Children's Hospital of Philadelphia \\
 & PI: David T. Teachey and Caroline J. Diorio \\
-& Conducted survival and bioluminescent imaging studies to track progression of targeted B-cell and T-cell therapies in acute lymphoblastic leukemia using patient-derived xenograft models in immunocompromised mice. Developed interactive R Shiny / Quarto dashboards to document experimental workflows and monitor treatment efficacy and disease progression. \\[8pt]
+& \begin{itemize}\setlength{\itemsep}{0pt}
+  \item Conducted \textbf{survival and bioluminescence imaging studies} in \textbf{patient-derived xenograft models} of acute lymphoblastic leukemia to assess targeted therapies for B-ALL and T-ALL.
+  \item Built a \href{https://github.com/mmccoy-01/bioluminescent_imaging_experimental_template}{\textbf{reproducible bioluminescence imaging workflow}} with R, Quarto, Shiny, and renv to integrate longitudinal imaging data and animal metadata, document experiments, and track disease progression and treatment efficacy.
+  \item Developed a \href{https://github.com/mmccoy-01/arm_randomization}{\textbf{treatment-arm randomization tool}} in R Shiny to balance baseline bioluminescent disease burden across mouse treatment groups.
+  \end{itemize} \\[8pt]
 
 2022--2023 &
 \textbf{Laboratory Animal Caretaker}, Children's Hospital of Philadelphia, Department of Veterinary Resources \\
-& Maintained AALAS and AAALAC standards for research animal care and husbandry, conducted daily welfare checks, and supported SOP/GLP-compliant animal facility operations involving mice, rats, sheep, and pigs. \\[8pt]
+& \begin{itemize}\setlength{\itemsep}{0pt}
+  \item Performed \textbf{animal husbandry and daily welfare checks} for mice, rats, sheep, and pigs, following AALAS and AAALAC standards.
+  \item Supported animal facility operations under \textbf{standard operating procedures and Good Laboratory Practice}.
+  \end{itemize} \\[8pt]
 
 2020--2022 &
 \textbf{Research Assistant}, Rodent Altruism and Psycho-Pharmacology Lab, Arcadia University \\
 & PI: Logan J. Fields and Juan F. Duque \\
-& Administered oral cannabidiol treatments in rodent models of early-life stress, developed SOPs for open field and novel object recognition tasks, and contributed to IACUC protocol development and approval. \\[8pt]
+& \begin{itemize}\setlength{\itemsep}{0pt}
+  \item Administered \textbf{oral cannabidiol} in rodent models of early-life stress.
+  \item Developed SOPs for \textbf{open field and novel object recognition assays} and contributed to IACUC protocol development and approval.
+  \end{itemize} \\[8pt]
 
 2020 &
 \textbf{Animal Care Staff}, Arcadia University \\
-& Provided hands-on husbandry for laboratory rats, including handling, bedding changes, weighing, and feeding. \\
+& \begin{itemize}\setlength{\itemsep}{0pt}
+  \item Performed \textbf{laboratory rat husbandry}, including handling, bedding changes, weighing, and feeding.
+  \end{itemize} \\
 
 \end{longtable}
 
-\vspace{-15pt}
+## Research Software Projects
+
+- **[FigForge](https://github.com/mmccoy-01/figforge)** (Python, Shiny for Python). Built a browser-based workspace for non-destructive labeling of Western blots, gels, and other lane-based images, with reusable projects and publication-quality export.
+
+- **[NIH RePORTER & PubMed Bibliography Pipeline](https://github.com/mmccoy-01/nih_reporter_bibliography_tool)** (Python, Playwright). Automated retrieval of related NIH-funded projects and publications, with dataset and reference exports in MEDLINE, RIS, and BibTeX formats.
 
 # Publications
 <!-- Set spacing in between list -->
@@ -283,23 +296,22 @@ presentations %>%
   make_ordered_list()
 ```
 
-# Selected Research Software & Computational Tools
-
-- **[FigForge](https://github.com/mmccoy-01/figforge)** — *Python, Shiny for Python.* Developed a browser-based scientific figure workspace for non-destructive labeling and preparation of Western blots, gels, and other lane-based images, with reusable project files and publication-quality image export.
-
-- **[Reproducible Bioluminescent Imaging Experimental Workflow](https://github.com/mmccoy-01/bioluminescent_imaging_experimental_template)** — *R, Quarto, Shiny, renv.* Developed a modular framework integrating longitudinal imaging data, animal metadata, statistical analyses, visualization, and experimental documentation into reproducible interactive research dashboards.
-
-- **[Mouse Treatment-Arm Randomization Tool](https://github.com/mmccoy-01/arm_randomization)** — *R, Shiny.* Developed an interactive tool for assigning mice to experimental treatment groups while minimizing between- and within-group variation in bioluminescent disease burden to reduce allocation bias.
-
-- **[NIH RePORTER & PubMed Bibliography Pipeline](https://github.com/mmccoy-01/nih_reporter_bibliography_tool)** — *Python, Playwright.* Developed an automated pipeline for identifying related NIH-funded projects, retrieving associated publications, generating tidy research datasets, and exporting references in MEDLINE, RIS, and BibTeX formats.
-
 # Honors / Awards
 ```{r}
 awards <- get_cv_sheet("awards") %>%
   mutate(
-    date_sort = lubridate::my(date),
+    date_sort = lubridate::parse_date_time(
+      as.character(date),
+      orders = c("ymd", "mdy", "my", "ym", "Y"),
+      quiet = TRUE
+    ),
     across(where(is.character), escape_latex_text),
-    citation = paste0(description, " (", date, ")")
+    award_name = str_extract(
+      description,
+      "(?i)^.*?(?=:\\s+|, awarded by\\s+| from the Office of Career Education|\\s+[—–]\\s+|$)"
+    ),
+    award_details = substring(description, nchar(award_name) + 1L),
+    citation = paste0("**", award_name, "**", award_details, " (", date, ")")
   ) %>%
   arrange(desc(date_sort)) %>%
   select(-date_sort)
@@ -315,8 +327,18 @@ awards %>%
 
 # Teaching Experience
 ```{r}
-classes <- get_cv_sheet("classes") %>%
+classes <- get_cv_sheet("classes")
+
+if (!"university" %in% names(classes)) {
+  classes$university <- rep(NA_character_, nrow(classes))
+}
+
+classes <- classes %>%
   mutate(
+    university = coalesce(
+      na_if(trimws(university), ""),
+      if_else(semester %in% c("F20", "S21", "F21", "S22"), "Arcadia University", "")
+    ),
     semester = recode(
       semester,
       "F20" = "Fall 2020",
@@ -327,12 +349,15 @@ classes <- get_cv_sheet("classes") %>%
     role = recode(type, assistant = "Teaching Assistant"),
     course = name
   ) %>%
-  select(Semester = semester, Role = role, Course = course, Level = level) %>%
+  select(
+    Semester = semester, Role = role, Course = course,
+    Level = level, University = university
+  ) %>%
   mutate(across(everything(), escape_latex_text))
 
 classes %>%
   kbl(booktabs = TRUE, linesep = "", escape = FALSE) %>%
-  kable_styling(latex_options = c("hold_position", "striped"))
+  kable_styling(latex_options = c("hold_position", "striped", "scale_down"))
 ```
 
 # Service and Community Involvement
